@@ -1,0 +1,4 @@
+target/
+synapse.db
+.vscode/
+reports/
